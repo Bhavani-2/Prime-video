@@ -1,0 +1,24 @@
+/* Write your CSS here */
+* {
+  font-family: 'Roboto';
+}
+.main-container {
+  display: flex;
+  flex-direction: column;
+  background-color: #000000;
+  min-height: 100vh;
+}
+.prime-img {
+  height: 40vh;
+}
+.heading {
+  color: #ffffff;
+}
+.movie-container {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+.slider-container {
+  padding: 40px;
+}
